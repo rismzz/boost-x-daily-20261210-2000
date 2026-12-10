@@ -79,6 +79,9 @@ pilih post lain dari pool, sesuaikan kata-katanya dengan isi post itu):
 
 ## Repo / bundle / submit
 
-- Repo GitHub: (diisi setelah gh repo create + push — lihat bawah)
+- Repo GitHub: PUBLIC dibuat + push OK — https://github.com/rismzz/boost-x-daily-20261210-2000,
+  commit 0c4593b9b732a9a2e1413f0ff0f2359fd5f62ebf = remote HEAD (terverifikasi via ls-remote).
+- About GitHub: DI-SET + terverifikasi via API — homepage
+  https://make.fun/bounty/boost-x-daily-20261210-2000, topic makefun; repo public.
 - Bundle: BELUM (dibuat setelah POSTS.json terisi alamat post asli).
 - **BELUM SIAP SUBMIT — menunggu post X pengguna.**

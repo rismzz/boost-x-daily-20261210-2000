@@ -80,7 +80,8 @@ pilih post lain dari pool, sesuaikan kata-katanya dengan isi post itu):
 ## Repo / bundle / submit
 
 - Repo GitHub: PUBLIC dibuat + push OK — https://github.com/rismzz/boost-x-daily-20261210-2000,
-  commit 0c4593b9b732a9a2e1413f0ff0f2359fd5f62ebf = remote HEAD (terverifikasi via ls-remote).
+  commit HEAD e3d47073e56122147244c87c7b91f9af697c132a = remote HEAD (terverifikasi via ls-remote;
+  commit kode awal 0c4593b9b732a9a2e1413f0ff0f2359fd5f62ebf).
 - About GitHub: DI-SET + terverifikasi via API — homepage
   https://make.fun/bounty/boost-x-daily-20261210-2000, topic makefun; repo public.
 - Bundle: BELUM (dibuat setelah POSTS.json terisi alamat post asli).
